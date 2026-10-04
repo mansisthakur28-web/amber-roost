@@ -137,6 +137,6 @@ export const cafeConfig: CafeConfig = {
       "work friendly cafe Bhopal",
       "artisan coffee shop",
     ],
-    siteUrl: "https://amberroostcafe.in",
+    siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://amberroostcafe.in",
   },
 };
