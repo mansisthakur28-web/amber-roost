@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #F7F4EE;
+  --foreground: #231B15;
+}
+
+@layer base {
+  * {
+    border-color: rgba(35, 27, 21, 0.12);
+  }
+  
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--background);
+    color: var(--foreground);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    overflow-x: hidden;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Custom focus outline for accessibility */
+  :focus-visible {
+    outline: 2px solid #B8734D;
+    outline-offset: 2px;
+  }
+}
+
+/* 3D Perspective for Menu Book */
+.perspective-1500 {
+  perspective: 1500px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(-180deg);
+}
+
+/* Subtle textured paper effect */
+.paper-texture {
+  background-color: #FDFBF7;
+  background-image: radial-gradient(rgba(35, 27, 21, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.paper-crease {
+  box-shadow: inset 16px 0 30px -10px rgba(35, 27, 21, 0.08),
+              inset -16px 0 30px -10px rgba(35, 27, 21, 0.08);
+}
+
+.spine-shadow {
+  box-shadow: inset -12px 0 20px -8px rgba(35, 27, 21, 0.15);
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F7F4EE;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #DFD5C3;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B8734D;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
