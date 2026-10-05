@@ -33,12 +33,12 @@ export function FinalCTA() {
           in the garden, or a late slice of Basque cheesecake, our doors are open.
         </p>
 
-        <div className="flex flex-wrap items-center justify-center gap-4 pt-4">
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 pt-4">
           <a
             href={cafeConfig.googleMaps.directionsUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-cream-50 text-espresso-950 font-sans text-sm font-semibold hover:bg-terracotta-400 hover:text-white transition-all shadow-float"
+            className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-cream-50 text-espresso-950 font-sans text-sm font-semibold hover:bg-terracotta-400 hover:text-white transition-all shadow-float w-full sm:w-auto min-h-[44px]"
           >
             <Navigation className="w-4 h-4 text-espresso-900 group-hover:text-white" />
             <span>Get Directions</span>
@@ -48,7 +48,7 @@ export function FinalCTA() {
             href={createGeneralWhatsAppLink()}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full border border-cream-200/30 text-cream-50 font-sans text-sm font-medium hover:border-cream-50 hover:bg-white/5 transition-colors"
+            className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full border border-cream-200/30 text-cream-50 font-sans text-sm font-medium hover:border-cream-50 hover:bg-white/5 transition-colors w-full sm:w-auto min-h-[44px]"
           >
             <MessageCircle className="w-4 h-4 text-emerald-400" />
             <span>Order on WhatsApp</span>

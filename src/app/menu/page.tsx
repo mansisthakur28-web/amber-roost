@@ -22,7 +22,7 @@ export default function MenuPage() {
             <Sparkles className="w-3.5 h-3.5" />
             Seasonal Edition · Spring 2026
           </span>
-          <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-espresso-950 font-normal tracking-tight">
+          <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl text-espresso-950 font-normal tracking-tight">
             The Digital Menu Book
           </h1>
           <p className="font-sans text-sm sm:text-base text-espresso-700 leading-relaxed">
@@ -84,24 +84,24 @@ export default function MenuPage() {
             </div>
           </div>
 
-          <div className="mt-6 pt-6 border-t border-espresso-900/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-sans text-espresso-700">
+          <div className="mt-6 pt-6 border-t border-espresso-900/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-sans text-espresso-700 text-center sm:text-left">
             <span>Special dietary request or large takeaway order?</span>
-            <div className="flex items-center gap-3">
+            <div className="flex flex-wrap items-center justify-center gap-3">
               <a
                 href={createGeneralWhatsAppLink()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 font-medium text-terracotta-600 hover:underline"
+                className="inline-flex items-center gap-1.5 font-medium text-terracotta-600 hover:underline min-h-[36px] py-1"
               >
-                <MessageSquare className="w-3.5 h-3.5 text-emerald-600" />
+                <MessageSquare className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
                 <span>WhatsApp Barista</span>
               </a>
               <span>·</span>
               <a
                 href={`tel:${cafeConfig.phone}`}
-                className="inline-flex items-center gap-1.5 font-medium text-espresso-950 hover:underline"
+                className="inline-flex items-center gap-1.5 font-medium text-espresso-950 hover:underline min-h-[36px] py-1"
               >
-                <Phone className="w-3.5 h-3.5 text-espresso-600" />
+                <Phone className="w-3.5 h-3.5 text-espresso-600 shrink-0" />
                 <span>{cafeConfig.displayPhone}</span>
               </a>
             </div>

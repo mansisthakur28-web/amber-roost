@@ -35,7 +35,7 @@ export function ContactForm() {
   };
 
   return (
-    <div className="bg-cream-50 p-6 sm:p-10 rounded-2xl border border-espresso-900/10 shadow-card">
+    <div className="bg-cream-50 p-4 sm:p-10 rounded-2xl border border-espresso-900/10 shadow-card">
       <h3 className="font-serif text-2xl text-espresso-950 font-normal mb-2">
         Send us a message
       </h3>
@@ -54,7 +54,7 @@ export function ContactForm() {
           <button
             type="button"
             onClick={() => setSubmitted(false)}
-            className="text-xs font-sans text-terracotta-600 hover:underline pt-2 inline-block font-medium"
+            className="text-xs font-sans text-terracotta-600 hover:underline pt-2 inline-block font-medium min-h-[36px]"
           >
             Send another message
           </button>
@@ -75,7 +75,7 @@ export function ContactForm() {
               value={formData.name}
               onChange={(e) => setFormData({ ...formData, name: e.target.value })}
               placeholder="e.g. Priyanshu Sharma"
-              className="w-full px-4 py-2.5 rounded-lg border border-espresso-900/15 bg-cream-100 text-espresso-950 text-sm font-sans focus:outline-none focus:border-terracotta-500 focus:bg-cream-50 transition-colors"
+              className="w-full px-4 py-2.5 rounded-lg border border-espresso-900/15 bg-cream-100 text-espresso-950 text-base sm:text-sm font-sans focus:outline-none focus:border-terracotta-500 focus:bg-cream-50 transition-colors"
             />
           </div>
 
@@ -94,7 +94,7 @@ export function ContactForm() {
                 value={formData.contact}
                 onChange={(e) => setFormData({ ...formData, contact: e.target.value })}
                 placeholder="+91 or email"
-                className="w-full px-4 py-2.5 rounded-lg border border-espresso-900/15 bg-cream-100 text-espresso-950 text-sm font-sans focus:outline-none focus:border-terracotta-500 focus:bg-cream-50 transition-colors"
+                className="w-full px-4 py-2.5 rounded-lg border border-espresso-900/15 bg-cream-100 text-espresso-950 text-base sm:text-sm font-sans focus:outline-none focus:border-terracotta-500 focus:bg-cream-50 transition-colors"
               />
             </div>
 
@@ -109,7 +109,7 @@ export function ContactForm() {
                 id="subject"
                 value={formData.subject}
                 onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
-                className="w-full px-4 py-2.5 rounded-lg border border-espresso-900/15 bg-cream-100 text-espresso-950 text-sm font-sans focus:outline-none focus:border-terracotta-500 focus:bg-cream-50 transition-colors"
+                className="w-full px-4 py-2.5 rounded-lg border border-espresso-900/15 bg-cream-100 text-espresso-950 text-base sm:text-sm font-sans focus:outline-none focus:border-terracotta-500 focus:bg-cream-50 transition-colors"
               >
                 <option value="General Enquiry">General Enquiry</option>
                 <option value="Private Gathering / Event">Private Gathering / Event</option>
@@ -134,14 +134,14 @@ export function ContactForm() {
               value={formData.message}
               onChange={(e) => setFormData({ ...formData, message: e.target.value })}
               placeholder="Tell us what you have in mind..."
-              className="w-full px-4 py-2.5 rounded-lg border border-espresso-900/15 bg-cream-100 text-espresso-950 text-sm font-sans focus:outline-none focus:border-terracotta-500 focus:bg-cream-50 transition-colors resize-none"
+              className="w-full px-4 py-2.5 rounded-lg border border-espresso-900/15 bg-cream-100 text-espresso-950 text-base sm:text-sm font-sans focus:outline-none focus:border-terracotta-500 focus:bg-cream-50 transition-colors resize-none"
             />
           </div>
 
           <div className="pt-2 flex flex-col sm:flex-row gap-3">
             <button
               type="submit"
-              className="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-espresso-900 text-cream-50 font-sans text-xs uppercase tracking-wider font-semibold hover:bg-terracotta-500 transition-colors shadow-sm"
+              className="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-espresso-900 text-cream-50 font-sans text-xs uppercase tracking-wider font-semibold hover:bg-terracotta-500 transition-colors shadow-sm min-h-[44px]"
             >
               <MessageSquare className="w-4 h-4 text-emerald-400" />
               <span>Send via WhatsApp</span>
@@ -150,7 +150,7 @@ export function ContactForm() {
             <button
               type="button"
               onClick={handleMailto}
-              className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full border border-espresso-900/20 text-espresso-900 font-sans text-xs uppercase tracking-wider font-medium hover:bg-cream-200/60 transition-colors"
+              className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full border border-espresso-900/20 text-espresso-900 font-sans text-xs uppercase tracking-wider font-medium hover:bg-cream-200/60 transition-colors min-h-[44px]"
             >
               <Mail className="w-4 h-4 text-espresso-600" />
               <span>Send via Email</span>

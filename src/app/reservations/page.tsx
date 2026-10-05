@@ -38,7 +38,7 @@ export default function ReservationsPage() {
             <Sparkles className="w-3.5 h-3.5" />
             Hospitality &amp; Bookings
           </span>
-          <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-espresso-950 font-normal tracking-tight">
+          <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl text-espresso-950 font-normal tracking-tight">
             Reserve a Table
           </h1>
           <p className="font-sans text-sm sm:text-base text-espresso-700 leading-relaxed">
@@ -98,13 +98,13 @@ export default function ReservationsPage() {
               </ul>
             </div>
 
-            <div className="pt-2 flex items-center justify-between text-xs font-sans text-espresso-700 border-t border-espresso-900/10">
+            <div className="pt-2 flex flex-col xs:flex-row xs:items-center justify-between text-xs font-sans text-espresso-700 border-t border-espresso-900/10 gap-2">
               <span>Prefer to book over phone?</span>
               <a
                 href={`tel:${cafeConfig.phone}`}
-                className="font-medium text-terracotta-600 hover:underline flex items-center gap-1.5"
+                className="font-medium text-terracotta-600 hover:underline flex items-center gap-1.5 min-h-[36px] py-1"
               >
-                <Phone className="w-3.5 h-3.5" />
+                <Phone className="w-3.5 h-3.5 shrink-0" />
                 <span>Call {cafeConfig.displayPhone}</span>
               </a>
             </div>

@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect, useCallback } from "react";
+import React, { useState, useEffect, useCallback, useRef } from "react";
 import Image from "next/image";
 import { galleryImages, GalleryImage } from "@/data/gallery";
 import { X, ChevronLeft, ChevronRight, Eye } from "lucide-react";
@@ -8,6 +8,7 @@ import { X, ChevronLeft, ChevronRight, Eye } from "lucide-react";
 export function GalleryView() {
   const [activeCategory, setActiveCategory] = useState<string>("all");
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
+  const touchStartXRef = useRef<number | null>(null);
 
   const categories = [
     { id: "all", label: "All Photographs" },
@@ -41,6 +42,24 @@ export function GalleryView() {
 
   const closeLightbox = () => {
     setLightboxIndex(null);
+  };
+
+  const handleTouchStart = (e: React.TouchEvent) => {
+    touchStartXRef.current = e.touches[0].clientX;
+  };
+
+  const handleTouchEnd = (e: React.TouchEvent) => {
+    if (touchStartXRef.current === null) return;
+    const touchEndX = e.changedTouches[0].clientX;
+    const diff = touchStartXRef.current - touchEndX;
+    if (Math.abs(diff) > 40) {
+      if (diff > 0) {
+        showNext();
+      } else {
+        showPrev();
+      }
+    }
+    touchStartXRef.current = null;
   };
 
   // Keyboard navigation & body scroll locking
@@ -137,6 +156,8 @@ export function GalleryView() {
           className="fixed inset-0 z-50 bg-espresso-950/95 backdrop-blur-md flex flex-col justify-between p-4 sm:p-8 animate-in fade-in duration-200"
           role="dialog"
           aria-modal="true"
+          onTouchStart={handleTouchStart}
+          onTouchEnd={handleTouchEnd}
         >
           {/* Top Bar */}
           <div className="flex items-center justify-between text-cream-200 max-w-6xl w-full mx-auto pb-4">
@@ -146,7 +167,7 @@ export function GalleryView() {
             <button
               type="button"
               onClick={closeLightbox}
-              className="p-2.5 rounded-full bg-espresso-900/80 text-cream-50 hover:bg-espresso-800 transition-colors"
+              className="p-2.5 rounded-full bg-espresso-900/80 text-cream-50 hover:bg-espresso-800 transition-colors min-w-[44px] min-h-[44px] flex items-center justify-center"
               aria-label="Close Lightbox (Escape)"
             >
               <X className="w-5 h-5" />
@@ -159,7 +180,7 @@ export function GalleryView() {
             <button
               type="button"
               onClick={showPrev}
-              className="absolute left-2 sm:left-4 z-10 p-3 rounded-full bg-espresso-900/80 text-cream-50 hover:bg-espresso-800 transition-colors shadow-md"
+              className="absolute left-1 sm:left-4 z-10 p-2.5 sm:p-3 rounded-full bg-espresso-900/80 text-cream-50 hover:bg-espresso-800 transition-colors shadow-md min-w-[44px] min-h-[44px] flex items-center justify-center"
               aria-label="Previous image (Left Arrow)"
             >
               <ChevronLeft className="w-6 h-6" />
@@ -183,7 +204,7 @@ export function GalleryView() {
             <button
               type="button"
               onClick={showNext}
-              className="absolute right-2 sm:right-4 z-10 p-3 rounded-full bg-espresso-900/80 text-cream-50 hover:bg-espresso-800 transition-colors shadow-md"
+              className="absolute right-1 sm:right-4 z-10 p-2.5 sm:p-3 rounded-full bg-espresso-900/80 text-cream-50 hover:bg-espresso-800 transition-colors shadow-md min-w-[44px] min-h-[44px] flex items-center justify-center"
               aria-label="Next image (Right Arrow)"
             >
               <ChevronRight className="w-6 h-6" />
@@ -196,7 +217,7 @@ export function GalleryView() {
               {currentLightboxImage.caption}
             </p>
             <p className="text-xs text-cream-400 font-sans mt-1">
-              Press Escape to close · Arrow keys to navigate
+              Press Escape to close · Swipe or use arrow keys to navigate
             </p>
           </div>
         </div>

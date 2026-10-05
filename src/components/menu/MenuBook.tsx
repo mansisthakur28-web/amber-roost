@@ -186,17 +186,17 @@ export function MenuBook() {
               )}
 
               {/* Top Page Header Bar */}
-              <div className="px-6 sm:px-10 pt-6 pb-4 border-b border-espresso-900/10 flex items-center justify-between">
-                <span className="font-serif text-sm tracking-widest text-espresso-700 uppercase font-semibold">
+              <div className="px-4 sm:px-10 pt-5 sm:pt-6 pb-3 sm:pb-4 border-b border-espresso-900/10 flex items-center justify-between">
+                <span className="font-serif text-xs sm:text-sm tracking-widest text-espresso-700 uppercase font-semibold">
                   {cafeConfig.name}
                 </span>
-                <span className="font-sans text-xs text-espresso-500 font-mono">
+                <span className="font-sans text-[11px] sm:text-xs text-espresso-500 font-mono">
                   PAGE 0{currentPage.pageNumber} / 0{totalPages}
                 </span>
               </div>
 
               {/* Dynamic Page Content Based on Page Type */}
-              <div className="p-6 sm:p-10 flex-1 flex flex-col justify-center">
+              <div className="p-4 sm:p-10 flex-1 flex flex-col justify-center">
                 {/* 1. FRONT COVER */}
                 {currentPage.type === "cover" && (
                   <div className="text-center py-8 sm:py-16 space-y-8 flex flex-col items-center justify-center">
@@ -208,7 +208,7 @@ export function MenuBook() {
                       <span className="text-xs uppercase tracking-widest text-terracotta-600 font-semibold font-sans block">
                         Artisan Roastery &amp; Sourdough Kitchen
                       </span>
-                      <h3 className="font-serif text-4xl sm:text-6xl text-espresso-950 font-normal tracking-tight">
+                      <h3 className="font-serif text-3xl sm:text-6xl text-espresso-950 font-normal tracking-tight">
                         {cafeConfig.name}
                       </h3>
                       <p className="text-sm font-serif italic text-espresso-700 max-w-sm mx-auto">
@@ -254,15 +254,15 @@ export function MenuBook() {
                     </div>
 
                     {/* Menu Items List with Realistic Printed Menu Layout */}
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6">
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4 sm:gap-y-6">
                       {currentPage.items?.map((item) => (
                         <div
                           key={item.id}
                           onClick={() => setSelectedItem(item)}
-                          className="group cursor-pointer p-3 -mx-3 rounded-lg hover:bg-cream-200/50 transition-colors"
+                          className="group cursor-pointer p-2.5 sm:p-3 -mx-2 sm:-mx-3 rounded-lg hover:bg-cream-200/50 transition-colors"
                         >
-                          <div className="flex items-baseline justify-between gap-4">
-                            <h4 className="font-serif text-lg font-medium text-espresso-950 group-hover:text-terracotta-600 transition-colors">
+                          <div className="flex items-start justify-between gap-2">
+                            <h4 className="font-serif text-base sm:text-lg font-medium text-espresso-950 group-hover:text-terracotta-600 transition-colors">
                               {item.name}
                             </h4>
                             <span className="font-sans font-semibold text-sm text-espresso-900 shrink-0">
@@ -341,23 +341,24 @@ export function MenuBook() {
               </div>
 
               {/* Bottom Page Controls Bar */}
-              <div className="px-6 sm:px-10 py-4 bg-cream-200/40 border-t border-espresso-900/10 flex items-center justify-between">
+              <div className="px-3 sm:px-10 py-3 sm:py-4 bg-cream-200/40 border-t border-espresso-900/10 flex items-center justify-between gap-2">
                 <button
                   type="button"
                   onClick={goToPrevPage}
                   disabled={currentPageIndex === 0}
-                  className={`inline-flex items-center gap-1 text-xs font-sans font-medium px-3 py-1.5 rounded-md transition-all ${
+                  className={`inline-flex items-center gap-1 text-xs font-sans font-medium px-2.5 sm:px-3 py-2 rounded-md transition-all min-h-[44px] ${
                     currentPageIndex === 0
                       ? "opacity-30 cursor-not-allowed text-espresso-400"
                       : "text-espresso-900 hover:bg-cream-300/50"
                   }`}
                   aria-label="Previous Menu Page"
                 >
-                  <ChevronLeft className="w-4 h-4" />
-                  <span>Previous Page</span>
+                  <ChevronLeft className="w-4 h-4 shrink-0" />
+                  <span className="hidden xs:inline">Previous Page</span>
+                  <span className="xs:hidden">Prev</span>
                 </button>
 
-                <div className="text-xs font-mono text-espresso-600">
+                <div className="text-xs font-mono text-espresso-600 whitespace-nowrap">
                   {currentPageIndex + 1} of {totalPages}
                 </div>
 
@@ -365,15 +366,16 @@ export function MenuBook() {
                   type="button"
                   onClick={goToNextPage}
                   disabled={currentPageIndex === totalPages - 1}
-                  className={`inline-flex items-center gap-1 text-xs font-sans font-medium px-3 py-1.5 rounded-md transition-all ${
+                  className={`inline-flex items-center gap-1 text-xs font-sans font-medium px-2.5 sm:px-3 py-2 rounded-md transition-all min-h-[44px] ${
                     currentPageIndex === totalPages - 1
                       ? "opacity-30 cursor-not-allowed text-espresso-400"
                       : "text-espresso-900 hover:bg-cream-300/50"
                   }`}
                   aria-label="Next Menu Page"
                 >
-                  <span>Next Page</span>
-                  <ChevronRight className="w-4 h-4" />
+                  <span className="hidden xs:inline">Next Page</span>
+                  <span className="xs:hidden">Next</span>
+                  <ChevronRight className="w-4 h-4 shrink-0" />
                 </button>
               </div>
             </div>
@@ -452,14 +454,14 @@ export function MenuBook() {
           onClick={() => setSelectedItem(null)}
         >
           <div
-            className="bg-cream-50 max-w-lg w-full rounded-2xl overflow-hidden shadow-float border border-espresso-900/20 relative animate-in zoom-in-95 duration-200"
+            className="bg-cream-50 max-w-lg w-full max-h-[90vh] overflow-y-auto rounded-2xl shadow-float border border-espresso-900/20 relative animate-in zoom-in-95 duration-200"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Close Button */}
             <button
               type="button"
               onClick={() => setSelectedItem(null)}
-              className="absolute top-3 right-3 z-10 p-2 rounded-full bg-espresso-900/60 text-cream-50 hover:bg-espresso-900 transition-colors"
+              className="absolute top-3 right-3 z-10 p-2.5 rounded-full bg-espresso-900/60 text-cream-50 hover:bg-espresso-900 transition-colors min-w-[44px] min-h-[44px] flex items-center justify-center"
               aria-label="Close details"
             >
               <X className="w-4 h-4" />
@@ -467,7 +469,7 @@ export function MenuBook() {
 
             {/* Optional Image */}
             {selectedItem.image && (
-              <div className="relative aspect-[16/10] w-full">
+              <div className="relative aspect-[16/10] w-full shrink-0">
                 <Image
                   src={selectedItem.image}
                   alt={selectedItem.name}
@@ -479,10 +481,10 @@ export function MenuBook() {
             )}
 
             {/* Content Body */}
-            <div className="p-6 sm:p-8 space-y-5">
+            <div className="p-5 sm:p-8 space-y-4 sm:space-y-5">
               <div>
                 <div className="flex items-start justify-between gap-4">
-                  <h3 className="font-serif text-2xl text-espresso-950 font-normal">
+                  <h3 className="font-serif text-xl sm:text-2xl text-espresso-950 font-normal">
                     {selectedItem.name}
                   </h3>
                   <span className="font-sans font-bold text-xl text-terracotta-500 whitespace-nowrap">
@@ -524,9 +526,9 @@ export function MenuBook() {
                   href={createOrderWhatsAppLink(selectedItem.name, selectedItem.price)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full flex items-center justify-center gap-2 py-3.5 rounded-full bg-espresso-900 text-cream-50 font-sans text-sm font-medium hover:bg-terracotta-500 transition-colors shadow-sm"
+                  className="w-full flex items-center justify-center gap-2 py-3.5 px-4 rounded-full bg-espresso-900 text-cream-50 font-sans text-sm font-medium hover:bg-terracotta-500 transition-colors shadow-sm min-h-[44px] text-center"
                 >
-                  <MessageSquare className="w-4 h-4 text-emerald-400" />
+                  <MessageSquare className="w-4 h-4 text-emerald-400 shrink-0" />
                   <span>Order this on WhatsApp ({formatINR(selectedItem.price)})</span>
                 </a>
                 <p className="text-[11px] text-center text-espresso-500 font-sans">

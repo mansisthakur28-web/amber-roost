@@ -45,7 +45,7 @@ export default function AboutPage() {
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-sans font-medium uppercase tracking-wider text-terracotta-600 bg-cream-200/80 border border-espresso-900/10">
               Our Journey · Estd. 2022
             </span>
-            <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-espresso-950 font-normal leading-[1.1] tracking-tight">
+            <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl text-espresso-950 font-normal leading-[1.1] tracking-tight">
               A celebration of patience, slow mornings, and honest craft.
             </h1>
             <p className="font-sans text-base sm:text-lg text-espresso-700 leading-relaxed max-w-xl">
@@ -65,8 +65,8 @@ export default function AboutPage() {
                 priority
               />
             </div>
-            <div className="absolute -bottom-4 -left-4 bg-espresso-900 text-cream-50 p-4 rounded-xl shadow-float max-w-[220px]">
-              <p className="font-serif text-base text-cream-100 italic">
+            <div className="absolute bottom-2 left-2 sm:-bottom-4 sm:-left-4 bg-espresso-900 text-cream-50 p-3 sm:p-4 rounded-xl shadow-float max-w-[190px] sm:max-w-[220px]">
+              <p className="font-serif text-sm sm:text-base text-cream-100 italic">
                 &ldquo;Time is our most important ingredient.&rdquo;
               </p>
             </div>
@@ -74,11 +74,11 @@ export default function AboutPage() {
         </div>
 
         {/* Narrative Section */}
-        <div className="bg-cream-50 p-8 sm:p-14 rounded-3xl border border-espresso-900/10 shadow-subtle space-y-8 max-w-4xl mx-auto">
+        <div className="bg-cream-50 p-6 sm:p-14 rounded-2xl sm:rounded-3xl border border-espresso-900/10 shadow-subtle space-y-6 sm:space-y-8 max-w-4xl mx-auto">
           <span className="text-xs uppercase tracking-widest text-terracotta-500 font-semibold font-sans block text-center">
             The Philosophy
           </span>
-          <h2 className="font-serif text-3xl sm:text-4xl text-espresso-950 font-normal text-center leading-snug">
+          <h2 className="font-serif text-2xl sm:text-4xl text-espresso-950 font-normal text-center leading-snug">
             Why we roast small and ferment slow.
           </h2>
 
@@ -120,7 +120,7 @@ export default function AboutPage() {
               return (
                 <div
                   key={i}
-                  className="bg-cream-50 p-8 rounded-2xl border border-espresso-900/10 shadow-subtle space-y-4 flex flex-col justify-between"
+                  className="bg-cream-50 p-6 sm:p-8 rounded-2xl border border-espresso-900/10 shadow-subtle space-y-4 flex flex-col justify-between"
                 >
                   <div className="space-y-3">
                     <div className="w-12 h-12 rounded-xl bg-cream-200/60 border border-espresso-900/10 flex items-center justify-center text-terracotta-500">
@@ -140,7 +140,7 @@ export default function AboutPage() {
         </div>
 
         {/* Location & Visit Invitation */}
-        <div className="bg-espresso-950 text-cream-50 p-8 sm:p-14 rounded-3xl text-center space-y-6 max-w-3xl mx-auto">
+        <div className="bg-espresso-950 text-cream-50 p-6 sm:p-14 rounded-2xl sm:rounded-3xl text-center space-y-6 max-w-3xl mx-auto">
           <span className="text-xs uppercase tracking-widest text-amberGold-400 font-semibold font-sans">
             Come Experience It
           </span>
@@ -152,10 +152,10 @@ export default function AboutPage() {
             between 8:00 AM and 10:30 PM.
           </p>
 
-          <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 pt-2">
             <Link
               href="/menu"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-cream-50 text-espresso-950 font-sans text-xs uppercase tracking-wider font-semibold hover:bg-terracotta-400 hover:text-white transition-colors"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-cream-50 text-espresso-950 font-sans text-xs uppercase tracking-wider font-semibold hover:bg-terracotta-400 hover:text-white transition-colors w-full sm:w-auto min-h-[44px]"
             >
               <span>Explore The Menu Book</span>
               <ArrowRight className="w-4 h-4" />
@@ -164,7 +164,7 @@ export default function AboutPage() {
               href={cafeConfig.googleMaps.directionsUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-cream-200/30 text-cream-50 font-sans text-xs uppercase tracking-wider font-medium hover:border-cream-50 transition-colors"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full border border-cream-200/30 text-cream-50 font-sans text-xs uppercase tracking-wider font-medium hover:border-cream-50 transition-colors w-full sm:w-auto min-h-[44px]"
             >
               <MapPin className="w-4 h-4 text-amberGold-400" />
               <span>Get Directions</span>

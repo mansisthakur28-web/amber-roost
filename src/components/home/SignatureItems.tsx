@@ -104,9 +104,9 @@ export function SignatureItems() {
               </div>
             </div>
 
-            <div className="p-6 sm:p-8 space-y-4">
-              <div className="flex items-start justify-between gap-4">
-                <h3 className="font-serif text-2xl text-espresso-950 font-normal">
+            <div className="p-5 sm:p-8 space-y-4">
+              <div className="flex flex-col xs:flex-row xs:items-start justify-between gap-2 sm:gap-4">
+                <h3 className="font-serif text-xl sm:text-2xl text-espresso-950 font-normal">
                   {featuredItem.name}
                 </h3>
                 <span className="font-sans font-semibold text-lg text-terracotta-500 whitespace-nowrap">
@@ -118,7 +118,7 @@ export function SignatureItems() {
                 {featuredItem.description}
               </p>
 
-              <div className="pt-2 flex items-center justify-between">
+              <div className="pt-2 flex flex-wrap items-center justify-between gap-2">
                 <span className="text-xs text-sage-700 bg-sage-100 px-2 py-0.5 rounded border border-sage-200">
                   Vegetarian · Low Acidity
                 </span>
@@ -126,9 +126,9 @@ export function SignatureItems() {
                   href={createOrderWhatsAppLink(featuredItem.name, featuredItem.price)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-xs font-sans font-medium text-espresso-950 hover:text-terracotta-500 transition-colors"
+                  className="inline-flex items-center gap-1.5 text-xs font-sans font-medium text-espresso-950 hover:text-terracotta-500 transition-colors min-h-[36px] py-1"
                 >
-                  <MessageSquare className="w-3.5 h-3.5 text-emerald-600" />
+                  <MessageSquare className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
                   <span>Order on WhatsApp</span>
                 </a>
               </div>
@@ -154,7 +154,7 @@ export function SignatureItems() {
                   </div>
                 )}
                 
-                <div className="p-5 flex-1 flex flex-col justify-between space-y-3">
+                <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between space-y-3">
                   <div>
                     <div className="flex items-baseline justify-between gap-2">
                       <h4 className="font-serif text-lg text-espresso-950 font-medium group-hover:text-terracotta-500 transition-colors">
@@ -169,17 +169,17 @@ export function SignatureItems() {
                     </p>
                   </div>
 
-                  <div className="pt-2 border-t border-espresso-900/5 flex items-center justify-between">
-                    <span className="text-[11px] text-espresso-500 font-sans">
+                  <div className="pt-2 border-t border-espresso-900/5 flex items-center justify-between gap-2">
+                    <span className="text-[11px] text-espresso-500 font-sans truncate">
                       {item.tags?.[0] || "Fresh Daily"}
                     </span>
                     <a
                       href={createOrderWhatsAppLink(item.name, item.price)}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-xs text-terracotta-500 hover:underline inline-flex items-center gap-1 font-medium font-sans"
+                      className="text-xs text-terracotta-500 hover:underline inline-flex items-center gap-1 font-medium font-sans min-h-[32px] py-1 shrink-0"
                     >
-                      <MessageSquare className="w-3 h-3 text-emerald-600" />
+                      <MessageSquare className="w-3 h-3 text-emerald-600 shrink-0" />
                       Order
                     </a>
                   </div>

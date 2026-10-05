@@ -35,9 +35,9 @@ export function AtmosphereSection() {
                 className="object-cover"
               />
             </div>
-            <div className="mt-3 flex items-center justify-between text-xs text-espresso-600 font-sans">
+            <div className="mt-3 flex flex-col sm:flex-row sm:items-center justify-between text-xs text-espresso-600 font-sans gap-1">
               <span>The Garden Verandah · Dappled Morning Sunlight</span>
-              <span className="text-amberGold-600">8:00 AM – 11:30 PM</span>
+              <span className="text-amberGold-600 font-medium">8:00 AM – 11:30 PM</span>
             </div>
           </div>
 
@@ -72,7 +72,7 @@ export function AtmosphereSection() {
         </div>
 
         {/* Gallery Link */}
-        <div className="pt-10 flex justify-end">
+        <div className="pt-10 flex sm:justify-end">
           <Link
             href="/gallery"
             className="inline-flex items-center gap-2 text-sm font-sans font-medium text-espresso-900 hover:text-terracotta-500 transition-colors group"

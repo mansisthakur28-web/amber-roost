@@ -20,7 +20,7 @@ export default function GalleryPage() {
             <Camera className="w-3.5 h-3.5" />
             Visual Archive
           </span>
-          <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-espresso-950 font-normal tracking-tight">
+          <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl text-espresso-950 font-normal tracking-tight">
             Atmosphere &amp; Space
           </h1>
           <p className="font-sans text-sm sm:text-base text-espresso-700 leading-relaxed">
@@ -41,11 +41,11 @@ export default function GalleryPage() {
             href={cafeConfig.social.instagramUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 font-serif text-xl text-espresso-950 hover:text-terracotta-500 transition-colors mt-1"
+            className="inline-flex items-center gap-2 font-serif text-lg sm:text-xl text-espresso-950 hover:text-terracotta-500 transition-colors mt-1 min-h-[44px] py-1"
           >
-            <Instagram className="w-5 h-5 text-terracotta-500" />
+            <Instagram className="w-5 h-5 text-terracotta-500 shrink-0" />
             <span>{cafeConfig.social.instagramHandle}</span>
-            <ArrowUpRight className="w-4 h-4" />
+            <ArrowUpRight className="w-4 h-4 shrink-0" />
           </a>
         </div>
       </div>

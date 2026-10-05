@@ -21,7 +21,7 @@ export default function ContactPage() {
             <MapPin className="w-3.5 h-3.5" />
             Visit &amp; Inquire
           </span>
-          <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl text-espresso-950 font-normal tracking-tight">
+          <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl text-espresso-950 font-normal tracking-tight">
             Find Us in Arera Colony
           </h1>
           <p className="font-sans text-sm sm:text-base text-espresso-700 leading-relaxed">
@@ -74,7 +74,7 @@ export default function ContactPage() {
             </div>
 
             {/* Address & Hours Cards */}
-            <div className="bg-cream-50 p-6 sm:p-8 rounded-2xl border border-espresso-900/10 shadow-subtle space-y-6">
+            <div className="bg-cream-50 p-5 sm:p-8 rounded-2xl border border-espresso-900/10 shadow-subtle space-y-6">
               <div className="flex items-start gap-4">
                 <MapPin className="w-5 h-5 text-terracotta-500 shrink-0 mt-0.5" />
                 <div className="font-sans text-sm text-espresso-800">
@@ -94,7 +94,7 @@ export default function ContactPage() {
                       href={cafeConfig.googleMaps.directionsUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-xs text-terracotta-600 font-semibold hover:underline"
+                      className="inline-flex items-center gap-1.5 text-xs text-terracotta-600 font-semibold hover:underline min-h-[36px] py-1"
                     >
                       <Navigation className="w-3.5 h-3.5" />
                       <span>Get driving / walking directions</span>
@@ -110,7 +110,7 @@ export default function ContactPage() {
                     Operating Hours
                   </h3>
                   {cafeConfig.hours.map((h, i) => (
-                    <div key={i} className="flex justify-between gap-8">
+                    <div key={i} className="flex flex-col xs:flex-row xs:items-center justify-between gap-1 xs:gap-8">
                       <span className="text-espresso-600">{h.days}:</span>
                       <span className="font-medium text-espresso-950">{h.time}</span>
                     </div>

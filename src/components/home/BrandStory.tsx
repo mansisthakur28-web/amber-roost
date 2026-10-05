@@ -23,7 +23,7 @@ export function BrandStory() {
             
             {/* Small offset visual detail */}
             <div className="hidden sm:block absolute -top-6 -right-6 w-32 h-32 rounded-full border border-terracotta-400/30 -z-0 pointer-events-none" />
-            <div className="absolute -bottom-6 -right-4 bg-espresso-900 text-cream-50 p-4 rounded-xl shadow-float max-w-[200px]">
+            <div className="absolute bottom-2 right-2 sm:-bottom-6 sm:-right-4 bg-espresso-900 text-cream-50 p-3 sm:p-4 rounded-xl shadow-float max-w-[180px] sm:max-w-[200px]">
               <span className="text-xs uppercase tracking-widest text-amberGold-400 font-semibold block">
                 Philosophy
               </span>
@@ -39,7 +39,7 @@ export function BrandStory() {
               Welcome to {cafeConfig.name}
             </span>
 
-            <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl text-espresso-950 font-normal leading-[1.15]">
+            <h2 className="font-serif text-2xl sm:text-4xl md:text-5xl text-espresso-950 font-normal leading-[1.15]">
               &ldquo;Good coffee deserves good company.&rdquo;
             </h2>
 

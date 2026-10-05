@@ -34,7 +34,7 @@ export function ReservationForm() {
   };
 
   return (
-    <div className="bg-cream-50 p-6 sm:p-10 rounded-2xl border border-espresso-900/10 shadow-card">
+    <div className="bg-cream-50 p-4 sm:p-10 rounded-2xl border border-espresso-900/10 shadow-card">
       <div className="flex items-center gap-2 text-xs font-sans uppercase tracking-widest text-terracotta-600 font-semibold mb-2">
         <Sparkles className="w-3.5 h-3.5" />
         <span>Table Availability</span>
@@ -63,7 +63,7 @@ export function ReservationForm() {
               value={formData.name}
               onChange={(e) => setFormData({ ...formData, name: e.target.value })}
               placeholder="e.g. Ananya Roy"
-              className="w-full px-4 py-2.5 rounded-lg border border-espresso-900/15 bg-cream-100 text-espresso-950 text-sm font-sans focus:outline-none focus:border-terracotta-500 focus:bg-cream-50 transition-colors"
+              className="w-full px-4 py-2.5 rounded-lg border border-espresso-900/15 bg-cream-100 text-espresso-950 text-base sm:text-sm font-sans focus:outline-none focus:border-terracotta-500 focus:bg-cream-50 transition-colors"
             />
           </div>
 
@@ -81,7 +81,7 @@ export function ReservationForm() {
               value={formData.phone}
               onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
               placeholder="+91 98260 XXXXX"
-              className="w-full px-4 py-2.5 rounded-lg border border-espresso-900/15 bg-cream-100 text-espresso-950 text-sm font-sans focus:outline-none focus:border-terracotta-500 focus:bg-cream-50 transition-colors"
+              className="w-full px-4 py-2.5 rounded-lg border border-espresso-900/15 bg-cream-100 text-espresso-950 text-base sm:text-sm font-sans focus:outline-none focus:border-terracotta-500 focus:bg-cream-50 transition-colors"
             />
           </div>
         </div>
@@ -100,7 +100,7 @@ export function ReservationForm() {
               required
               value={formData.date}
               onChange={(e) => setFormData({ ...formData, date: e.target.value })}
-              className="w-full px-4 py-2.5 rounded-lg border border-espresso-900/15 bg-cream-100 text-espresso-950 text-sm font-sans focus:outline-none focus:border-terracotta-500 focus:bg-cream-50 transition-colors"
+              className="w-full px-4 py-2.5 rounded-lg border border-espresso-900/15 bg-cream-100 text-espresso-950 text-base sm:text-sm font-sans focus:outline-none focus:border-terracotta-500 focus:bg-cream-50 transition-colors"
             />
           </div>
 
@@ -117,7 +117,7 @@ export function ReservationForm() {
               required
               value={formData.time}
               onChange={(e) => setFormData({ ...formData, time: e.target.value })}
-              className="w-full px-4 py-2.5 rounded-lg border border-espresso-900/15 bg-cream-100 text-espresso-950 text-sm font-sans focus:outline-none focus:border-terracotta-500 focus:bg-cream-50 transition-colors"
+              className="w-full px-4 py-2.5 rounded-lg border border-espresso-900/15 bg-cream-100 text-espresso-950 text-base sm:text-sm font-sans focus:outline-none focus:border-terracotta-500 focus:bg-cream-50 transition-colors"
             />
           </div>
 
@@ -132,7 +132,7 @@ export function ReservationForm() {
               id="res-guests"
               value={formData.guests}
               onChange={(e) => setFormData({ ...formData, guests: e.target.value })}
-              className="w-full px-4 py-2.5 rounded-lg border border-espresso-900/15 bg-cream-100 text-espresso-950 text-sm font-sans focus:outline-none focus:border-terracotta-500 focus:bg-cream-50 transition-colors"
+              className="w-full px-4 py-2.5 rounded-lg border border-espresso-900/15 bg-cream-100 text-espresso-950 text-base sm:text-sm font-sans focus:outline-none focus:border-terracotta-500 focus:bg-cream-50 transition-colors"
             >
               <option value="1 Guest">1 Guest (Solo / Work)</option>
               <option value="2 Guests">2 Guests</option>
@@ -154,7 +154,7 @@ export function ReservationForm() {
             id="seating-pref"
             value={formData.seating}
             onChange={(e) => setFormData({ ...formData, seating: e.target.value })}
-            className="w-full px-4 py-2.5 rounded-lg border border-espresso-900/15 bg-cream-100 text-espresso-950 text-sm font-sans focus:outline-none focus:border-terracotta-500 focus:bg-cream-50 transition-colors"
+            className="w-full px-4 py-2.5 rounded-lg border border-espresso-900/15 bg-cream-100 text-espresso-950 text-base sm:text-sm font-sans focus:outline-none focus:border-terracotta-500 focus:bg-cream-50 transition-colors"
           >
             <option value="Garden Verandah">Garden Verandah (Open-air &amp; Greenery)</option>
             <option value="Indoor Main Room">Indoor Main Room (Air-conditioned)</option>
@@ -176,14 +176,14 @@ export function ReservationForm() {
             value={formData.notes}
             onChange={(e) => setFormData({ ...formData, notes: e.target.value })}
             placeholder="e.g. Birthday celebration, bringing pet dog, high chair needed"
-            className="w-full px-4 py-2.5 rounded-lg border border-espresso-900/15 bg-cream-100 text-espresso-950 text-sm font-sans focus:outline-none focus:border-terracotta-500 focus:bg-cream-50 transition-colors"
+            className="w-full px-4 py-2.5 rounded-lg border border-espresso-900/15 bg-cream-100 text-espresso-950 text-base sm:text-sm font-sans focus:outline-none focus:border-terracotta-500 focus:bg-cream-50 transition-colors"
           />
         </div>
 
         <div className="pt-3 space-y-2">
           <button
             type="submit"
-            className="w-full inline-flex items-center justify-center gap-2 py-3.5 rounded-full bg-espresso-900 text-cream-50 font-sans text-xs uppercase tracking-wider font-semibold hover:bg-terracotta-500 transition-colors shadow-sm"
+            className="w-full inline-flex items-center justify-center gap-2 py-3.5 px-4 rounded-full bg-espresso-900 text-cream-50 font-sans text-xs uppercase tracking-wider font-semibold hover:bg-terracotta-500 transition-colors shadow-sm min-h-[44px]"
           >
             <MessageSquare className="w-4 h-4 text-emerald-400" />
             <span>Send Reservation Enquiry on WhatsApp</span>

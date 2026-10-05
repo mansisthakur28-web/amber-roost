@@ -60,7 +60,7 @@ export function CustomerNote() {
           {patronNotes.map((note, idx) => (
             <div
               key={idx}
-              className="bg-cream-50 p-6 sm:p-8 rounded-2xl border border-espresso-900/10 shadow-subtle flex flex-col justify-between"
+              className="bg-cream-50 p-5 sm:p-8 rounded-2xl border border-espresso-900/10 shadow-subtle flex flex-col justify-between"
             >
               <div>
                 <MessageSquareQuote className="w-8 h-8 text-amberGold-500/60 mb-4" />
@@ -70,7 +70,7 @@ export function CustomerNote() {
               </div>
 
               <div className="pt-4 border-t border-espresso-900/10">
-                <div className="flex items-center justify-between">
+                <div className="flex flex-wrap items-center justify-between gap-1">
                   <span className="font-sans font-medium text-sm text-espresso-950">
                     {note.author}
                   </span>

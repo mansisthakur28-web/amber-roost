@@ -23,7 +23,7 @@ export function Footer() {
                 href={cafeConfig.social.instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-10 h-10 rounded-full border border-cream-200/20 flex items-center justify-center text-cream-200 hover:text-terracotta-400 hover:border-terracotta-400 transition-colors"
+                className="w-11 h-11 rounded-full border border-cream-200/20 flex items-center justify-center text-cream-200 hover:text-terracotta-400 hover:border-terracotta-400 transition-colors"
                 aria-label={`Follow ${cafeConfig.name} on Instagram`}
               >
                 <Instagram className="w-4 h-4" />
@@ -32,7 +32,7 @@ export function Footer() {
                 href={cafeConfig.social.facebookUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-10 h-10 rounded-full border border-cream-200/20 flex items-center justify-center text-cream-200 hover:text-terracotta-400 hover:border-terracotta-400 transition-colors"
+                className="w-11 h-11 rounded-full border border-cream-200/20 flex items-center justify-center text-cream-200 hover:text-terracotta-400 hover:border-terracotta-400 transition-colors"
                 aria-label={`Follow ${cafeConfig.name} on Facebook`}
               >
                 <Facebook className="w-4 h-4" />
@@ -145,13 +145,13 @@ export function Footer() {
         </div>
 
         {/* Bottom Credits & Copyright */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs font-sans text-cream-400/50 gap-4">
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs font-sans text-cream-400/50 gap-4 text-center sm:text-left">
           <p>
             © {new Date().getFullYear()} {cafeConfig.name}. All rights reserved.
           </p>
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-6">
             <span>Freshly roasted in Bhopal</span>
-            <span>·</span>
+            <span className="hidden xs:inline">·</span>
             <span>Artisan Direct Trade</span>
           </div>
         </div>

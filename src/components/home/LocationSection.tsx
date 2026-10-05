@@ -57,12 +57,12 @@ export function LocationSection() {
             </div>
 
             {/* Action Buttons */}
-            <div className="flex flex-wrap gap-4 pt-4">
+            <div className="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 pt-4">
               <a
                 href={cafeConfig.googleMaps.directionsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-espresso-900 text-cream-50 font-sans text-sm font-medium hover:bg-terracotta-500 transition-colors shadow-sm"
+                className="inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3.5 rounded-full bg-espresso-900 text-cream-50 font-sans text-sm font-medium hover:bg-terracotta-500 transition-colors shadow-sm w-full sm:w-auto min-h-[44px]"
               >
                 <Navigation className="w-4 h-4" />
                 <span>Get Directions</span>
@@ -72,7 +72,7 @@ export function LocationSection() {
                 href={createGeneralWhatsAppLink()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-espresso-900/30 text-espresso-900 font-sans text-sm font-medium hover:border-espresso-900 hover:bg-cream-200/50 transition-colors"
+                className="inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3.5 rounded-full border border-espresso-900/30 text-espresso-900 font-sans text-sm font-medium hover:border-espresso-900 hover:bg-cream-200/50 transition-colors w-full sm:w-auto min-h-[44px]"
               >
                 <MessageCircle className="w-4 h-4 text-emerald-600" />
                 <span>Message on WhatsApp</span>
@@ -80,7 +80,7 @@ export function LocationSection() {
 
               <a
                 href={`tel:${cafeConfig.phone}`}
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-espresso-900/10 text-espresso-800 font-sans text-sm font-medium hover:bg-cream-200/50 transition-colors"
+                className="inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3.5 rounded-full border border-espresso-900/10 text-espresso-800 font-sans text-sm font-medium hover:bg-cream-200/50 transition-colors w-full sm:w-auto min-h-[44px]"
               >
                 <Phone className="w-4 h-4 text-espresso-600" />
                 <span>Call {cafeConfig.displayPhone}</span>

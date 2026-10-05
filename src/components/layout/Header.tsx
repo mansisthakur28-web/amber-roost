@@ -47,23 +47,23 @@ export function Header() {
             : "bg-[#F7F4EE] border-b border-espresso-900/5 py-5"
         }`}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 flex items-center justify-between">
           {/* Brand Logo & Tagline */}
           <Link
             href="/"
-            className="group flex flex-col focus:outline-none"
+            className="group flex flex-col focus:outline-none max-w-[230px] sm:max-w-none"
             aria-label={`${cafeConfig.name} - Home`}
           >
             <div className="flex items-center gap-2">
-              <span className="font-serif text-2xl sm:text-3xl tracking-tight text-espresso-900 font-semibold group-hover:text-terracotta-500 transition-colors">
+              <span className="font-serif text-xl sm:text-2xl lg:text-3xl tracking-tight text-espresso-950 font-semibold group-hover:text-terracotta-500 transition-colors">
                 {cafeConfig.name}
               </span>
               <span className="hidden sm:inline-block text-[10px] tracking-widest uppercase px-1.5 py-0.5 rounded border border-espresso-900/20 text-espresso-700 bg-cream-200/50">
                 Estd 2022
               </span>
             </div>
-            <span className="text-[11px] font-sans text-espresso-600 tracking-wider uppercase font-medium">
-              Artisan Roastery & Kitchen · Bhopal
+            <span className="text-[10px] sm:text-[11px] font-sans text-espresso-600 tracking-wider uppercase font-medium truncate">
+              Artisan Roastery &amp; Kitchen · Bhopal
             </span>
           </Link>
 
@@ -91,13 +91,13 @@ export function Header() {
           </nav>
 
           {/* Header Actions */}
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-2 sm:gap-3">
             {/* WhatsApp CTA */}
             <a
               href={createGeneralWhatsAppLink()}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden sm:inline-flex items-center gap-1.5 text-xs font-medium tracking-wide uppercase px-4 py-2.5 rounded-full bg-espresso-900 text-cream-50 hover:bg-terracotta-500 transition-colors shadow-sm focus:outline-none focus:ring-2 focus:ring-terracotta-500"
+              className="hidden sm:inline-flex items-center gap-1.5 text-xs font-medium tracking-wide uppercase px-4 py-2.5 rounded-full bg-espresso-900 text-cream-50 hover:bg-terracotta-500 transition-colors shadow-sm focus:outline-none focus:ring-2 focus:ring-terracotta-500 min-h-[44px]"
               aria-label="Order on WhatsApp"
             >
               <span>Order on WhatsApp</span>
@@ -108,7 +108,7 @@ export function Header() {
             <button
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="md:hidden p-2 rounded-lg text-espresso-900 hover:bg-espresso-900/5 focus:outline-none focus:ring-2 focus:ring-terracotta-500"
+              className="md:hidden p-2.5 rounded-lg text-espresso-900 hover:bg-espresso-900/5 focus:outline-none focus:ring-2 focus:ring-terracotta-500 min-w-[44px] min-h-[44px] flex items-center justify-center"
               aria-expanded={mobileMenuOpen}
               aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
             >
@@ -121,7 +121,7 @@ export function Header() {
       {/* Mobile Slide-Down Navigation Panel */}
       {mobileMenuOpen && (
         <div
-          className="fixed inset-x-0 top-[65px] bottom-0 z-30 bg-[#F7F4EE] border-t border-espresso-900/10 flex flex-col justify-between p-6 overflow-y-auto md:hidden animate-in fade-in slide-in-from-top-4 duration-200"
+          className="fixed inset-x-0 top-[65px] bottom-0 z-30 bg-[#F7F4EE] border-t border-espresso-900/10 flex flex-col justify-between p-5 sm:p-6 overflow-y-auto md:hidden animate-in fade-in slide-in-from-top-4 duration-200 pb-28"
           role="dialog"
           aria-modal="true"
         >
@@ -167,7 +167,7 @@ export function Header() {
               href={createGeneralWhatsAppLink()}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full flex items-center justify-center gap-2 py-3.5 rounded-full bg-espresso-900 text-cream-50 font-medium text-sm hover:bg-terracotta-500 transition-colors shadow-sm"
+              className="w-full flex items-center justify-center gap-2 py-3.5 rounded-full bg-espresso-900 text-cream-50 font-medium text-sm hover:bg-terracotta-500 transition-colors shadow-sm min-h-[44px]"
             >
               <span>Order / Inquire on WhatsApp</span>
               <ArrowUpRight className="w-4 h-4" />

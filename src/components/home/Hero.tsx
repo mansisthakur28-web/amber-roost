@@ -25,21 +25,21 @@ export function Hero() {
             </div>
 
             {/* Main Editorial Headline */}
-            <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-[4rem] text-espresso-950 font-normal leading-[1.08] tracking-tight">
+            <h1 className="font-serif text-3xl sm:text-5xl md:text-6xl lg:text-[4rem] text-espresso-950 font-normal leading-[1.1] sm:leading-[1.08] tracking-tight">
               Coffee, conversations &amp; slow afternoons.
             </h1>
 
             {/* Editorial Lead Paragraph */}
-            <p className="font-sans text-base sm:text-lg text-espresso-700 leading-relaxed max-w-xl">
+            <p className="font-sans text-sm sm:text-base lg:text-lg text-espresso-700 leading-relaxed max-w-xl">
               A sunlit retreat in Arera Colony serving small-batch single-origin Arabica,
               36-hour cold-fermented sourdough, and honest food crafted without shortcuts.
             </p>
 
             {/* CTA Group */}
-            <div className="flex flex-wrap items-center gap-4 pt-2">
+            <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4 pt-2">
               <Link
                 href="/menu"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-espresso-900 text-cream-50 font-sans text-sm font-medium hover:bg-terracotta-500 transition-all duration-200 shadow-sm"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-espresso-900 text-cream-50 font-sans text-sm font-medium hover:bg-terracotta-500 transition-all duration-200 shadow-sm w-full sm:w-auto min-h-[44px]"
               >
                 <span>Explore Menu Book</span>
                 <ArrowRight className="w-4 h-4" />
@@ -49,14 +49,14 @@ export function Hero() {
                 href={createGeneralWhatsAppLink()}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-espresso-900/30 text-espresso-900 font-sans text-sm font-medium hover:border-espresso-900 hover:bg-cream-200/50 transition-colors"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full border border-espresso-900/30 text-espresso-900 font-sans text-sm font-medium hover:border-espresso-900 hover:bg-cream-200/50 transition-colors w-full sm:w-auto min-h-[44px]"
               >
                 <span>Order on WhatsApp</span>
               </a>
             </div>
 
             {/* Location & Quick Directions */}
-            <div className="pt-4 flex items-center gap-2 text-xs font-sans text-espresso-600">
+            <div className="pt-4 flex flex-wrap items-center gap-2 text-xs font-sans text-espresso-600">
               <MapPin className="w-4 h-4 text-terracotta-500 shrink-0" />
               <span>
                 {cafeConfig.address.line1}, {cafeConfig.address.area}, {cafeConfig.address.city}
@@ -66,7 +66,7 @@ export function Hero() {
                 href={cafeConfig.googleMaps.directionsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="underline hover:text-espresso-950 transition-colors"
+                className="underline hover:text-espresso-950 transition-colors whitespace-nowrap"
               >
                 Get Directions
               </a>
@@ -89,7 +89,7 @@ export function Hero() {
                 <div className="absolute inset-0 bg-gradient-to-t from-espresso-950/40 via-transparent to-transparent" />
                 
                 {/* Floating Micro-Badge */}
-                <div className="absolute bottom-4 left-4 right-4 bg-cream-50/95 backdrop-blur-sm p-3.5 rounded-xl border border-espresso-900/10 shadow-sm flex items-center justify-between">
+                <div className="absolute bottom-3 left-3 right-3 sm:bottom-4 sm:left-4 sm:right-4 bg-cream-50/95 backdrop-blur-sm p-3 sm:p-3.5 rounded-xl border border-espresso-900/10 shadow-sm flex items-center justify-between gap-2">
                   <div>
                     <p className="text-xs uppercase tracking-wider font-semibold text-espresso-900 font-sans">
                       Western Ghats Harvest
